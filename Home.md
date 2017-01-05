@@ -1,10 +1,13 @@
 Welcome to the Companion-Computer wiki!
 
 Flash Ubuntu 16.04 to emmc module of ODROID-XU4:
+
 step by step instructions:
 http://odroid.com/dokuwiki/doku.php?id=en:odroid_flashing_tools
+
 image downloaded from here:
 http://odroid.com/dokuwiki/doku.php?id=en:xu3_release_linux_ubuntu
+
 MD5SUM:
 https://help.ubuntu.com/community/HowToMD5SUM
 df(disk filesystem) and dd(http://unix.stackexchange.com/questions/170768/what-does-dd-stand-for):
